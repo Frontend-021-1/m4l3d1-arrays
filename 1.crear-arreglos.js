@@ -24,3 +24,21 @@ console.log(frutas[2]);
 
 // acceder al último elemento con propiedad .length
 console.log(frutas[frutas.length - 1]);
+
+// =====================
+// Iterando un array
+// =====================
+console.log('---------- ITERANDO ARRAYS ------------');
+const displayFrutas = document.getElementById('frutas');
+
+for (let i = 0; i < frutas.length; i++) {
+  console.log(frutas[i]);
+  const elemento = `
+  <div class="card col">
+    <div class="card-body">
+      <h5 class="card-title">${frutas[i]}</h5>
+    </div>
+  </div>
+  `;
+  displayFrutas.innerHTML += elemento;
+}
